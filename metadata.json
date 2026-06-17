@@ -1,0 +1,6 @@
+{
+  "name": "Tale Viral Link",
+  "description": "Premium video landing page with customizable mock YouTube-style thumbnails, duration details, view metrics, and options for downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
