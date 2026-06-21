@@ -58,7 +58,7 @@ const DEFAULT_VIDEOS: VideoItem[] = [
   }
 ];
 
-const AD_LINK = "https://www.effectivecpmnetwork.com/x7thptijz?key=a5aeba2e6c602b4f7d24df8138f67dd5";
+const AD_LINK = "https://www.effectivecpmnetwork.com/uwm0yuvzi?key=a6e19f3271f18530a5cf671ac2c3bbda";
 
 export default function App() {
   const [videos, setVideos] = useState<VideoItem[]>(() => {
